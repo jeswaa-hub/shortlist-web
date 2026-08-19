@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "9e0398db2e1bdf12",
+    "type": "split",
+    "children": [
+      {
+        "id": "545374eeeedbc4cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a709d6fc78378c43",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "log.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "log"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ceb0b7a54f8acdb4",
+    "type": "split",
+    "children": [
+      {
+        "id": "de000e38c83b4c96",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2d8fbe5fb9e4a7d1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "75806bb71e1c31c7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2f8a9b2f24e772c6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b801a366d50de1e7",
+    "type": "split",
+    "children": [
+      {
+        "id": "089649f4be9b1db2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1a39767c477d1647",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "node_modules/next/dist/docs/01-app/04-glossary.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "5b9a62b9b15ea1f7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "node_modules/next/dist/docs/01-app/04-glossary.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c9cb12a58faf3738",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ab0abe91a3ba4f6c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b7ec9a7cc6138337",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "node_modules/next/dist/docs/01-app/04-glossary.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a709d6fc78378c43",
+  "lastOpenFiles": [
+    "node_modules/next/dist/docs/01-app/04-glossary.md",
+    "tsconfig.json",
+    "tsconfig.tsbuildinfo",
+    "convex/_generated/server.js",
+    "convex/_generated/server.d.ts",
+    "convex/_generated/dataModel.d.ts",
+    "convex/_generated/api.js",
+    "convex/_generated/api.d.ts",
+    "convex/resumes.ts",
+    "convex/_generated",
+    "convex/users.ts",
+    "node_modules/depd/Readme.md",
+    "node_modules/depd/History.md",
+    "node_modules/code-block-writer/README.md",
+    "node_modules/readable-stream/doc/wg-meetings/2015-01-30.md",
+    "node_modules/mammoth/test/test-data/tiny-picture.png",
+    "node_modules/js-cookie/README.md",
+    "node_modules/glob-to-regexp/README.md",
+    "node_modules/@clerk/shared/README.md",
+    "node_modules/@clerk/react/README.md",
+    "node_modules/@clerk/nextjs/README.md",
+    "node_modules/@clerk/backend/README.md",
+    "node_modules/dequal/readme.md",
+    "brain/tech-stack/Tech Stack.md",
+    "brain/phases/Development Phases.md",
+    "brain/projects/AIJobApplicationAssistant.md",
+    "brain/features/Features.md",
+    "brain/design-system/Design System.md",
+    "brain/architecture/Architecture.md",
+    "brain/Environment Variables.md",
+    "node_modules/next/dist/docs/01-app/03-api-reference/05-config/01-next-config-js/webVitalsAttribution.md",
+    "node_modules/next/dist/docs/01-app/03-api-reference/05-config/01-next-config-js/webpack.md",
+    "node_modules/next/dist/docs/01-app/03-api-reference/05-config/01-next-config-js/useTypeScriptCli.md",
+    "node_modules/next/dist/docs/01-app/03-api-reference/05-config/01-next-config-js/urlImports.md",
+    "node_modules/next/dist/docs/01-app/03-api-reference/05-config/01-next-config-js/typescript.md",
+    "node_modules/next/dist/docs/01-app/03-api-reference/05-config/01-next-config-js/useOffline.md",
+    "node_modules/next/dist/docs/01-app/03-api-reference/05-config/01-next-config-js/useLightningcss.md",
+    "temp-setup/public/window.svg",
+    "temp-setup/public/vercel.svg",
+    "temp-setup/public/next.svg",
+    "temp-setup/public/globe.svg",
+    "temp-setup/public/file.svg"
+  ]
+}
