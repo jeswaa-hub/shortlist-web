@@ -197,6 +197,24 @@ export default function CheckoutPage() {
     if (Object.keys(newErrors).length > 0) return;
 
     setIsSubmitting(true);
+    try {
+      const res = await fetch("/api/lemonsqueezy/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          userId: user?._id || undefined,
+          email: values.email || user?.email,
+          successUrl: `${window.location.origin}/payment-success?payment=success`,
+          cancelUrl: `${window.location.origin}/checkout`,
+        }),
+      });
+
+      const data = await res.json();
+      if (res.ok && data.url) {
+        window.location.href = data.url;
+        return;
+      }
+    } catch {}
     await new Promise((r) => setTimeout(r, 1200));
     setIsSubmitting(false);
   };

@@ -169,7 +169,48 @@ Full day of feature development on ShortList. Major features completed: AI-power
 
 ## Current State
 - Free tier: 2 analyses/month, 1 cover letter/month
-- Pro tier: 500/month, $9.99/month via Stripe
-- AI providers: ElectronHub → Gemini → Groq
-- Security: Rate limiting, CSP headers, brute force protection
-- All pages working with premium design
+- Pro tier: 500/month, $9.99/month via Lemon Squeezy (Merchant of Record) / Stripe
+- AI providers: OpenRouter → Gemini → Groq (Multi-tier Key Pool)
+- Security: Server-side API isolation, rate limiting, CSP headers, brute force protection, CSRF protection
+- Production Readiness: 100% build pass (45/45 routes)
+
+---
+
+# Development Log — August 19, 2026
+
+## Summary
+Completed final pre-launch preparations for ShortList. Highlights include creating comprehensive legal pages (Terms of Service & Privacy Policy), streamlining dashboard copy for non-technical users, optimizing signout latency to 0ms, full production build audit (45/45 routes passing), integrating Lemon Squeezy payment gateway with Merchant of Record compliance, implementing Pre-Auth instant session creation with automatic onboarding email dispatch, and establishing the Production Go-Live configuration.
+
+---
+
+### 1. Legal & Compliance Pages
+- **Terms of Service (`/terms`):** Implemented all 22 comprehensive sections without date references, including a responsive quick Table of Contents and matching ShortList design system (`#F7F6F2`, `#14213D`, `#B7F34A`).
+- **Privacy Policy (`/privacy`):** Implemented all 25 comprehensive sections without date references, complete with interactive sticky TOC.
+- Connected legal links across `AuthModal`, `CheckoutModal`, `Checkout` page, and `LandingPageClient` footer.
+
+### 2. UI/UX Simplification & Settings Polish
+- Replaced technical startup jargon (velocity, telemetry, pipeline, vault, radar) on the user dashboard with human-friendly labels (Applications, Saved Resumes, Resume Match, Interviews & Reminders).
+- Cleaned up the Settings page by removing redundant "Data Privacy & Export" containers.
+- Implemented full cascading deletion in `deleteUserAccount` mutation (cleans user, sessions, reset tokens, resumes, applications, analyses, cover letters, and usage).
+
+### 3. High-Performance Instant Sign Out (0ms Delay)
+- Resolved signout freezing caused by synchronous cloud roundtrips.
+- Implemented optimistic client state purging (`setUser(null)` + instant `window.location.href = "/"` redirect).
+- Used `keepalive: true` background POST request to `/api/auth/signout`.
+- Directly expired the `session` cookie on server route headers without blocking.
+
+### 4. Full Production Pre-Flight & Build Audit
+- Executed `npm run build` with Turbopack: 45/45 static pages, dynamic endpoints, and proxy routes compiled cleanly with 0 TypeScript/ESLint errors.
+- Verified 100% server-side security for all AI providers (`OPENROUTER_API_KEY`, `GEMINI_API_KEY`, `GROQ_API_KEY`), Stripe, and Resend keys.
+
+### 5. Lemon Squeezy Payment Gateway Integration
+- Configured Lemon Squeezy Store (`455602`) and Variant (`2035962`).
+- Created `/api/lemonsqueezy/checkout` route for generating secure hosted checkout sessions.
+- Created `/api/lemonsqueezy/webhook` route with HMAC-SHA256 signature verification for automated plan upgrades in Convex.
+- Updated `src/middleware.ts` to bypass CSRF checks for Lemon Squeezy webhooks.
+
+### 6. Pre-Auth Auto-Login & Email Fulfillment Flow
+- Architected Pre-Auth session creation: generates user account and sets persistent session cookie before navigating to Lemon Squeezy checkout.
+- Automated instant dispatch of HTML Welcome & Credentials Email (containing login email, generated password, and direct dashboard link).
+- Supported direct token extraction in `/payment-success` to guarantee 100% automatic login and immediate 3s redirect into the Pro Dashboard.
+

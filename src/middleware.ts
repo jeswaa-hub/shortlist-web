@@ -33,6 +33,7 @@ export function middleware(request: NextRequest) {
   if (
     pathname.startsWith("/api/") &&
     !pathname.startsWith("/api/stripe/webhook") &&
+    !pathname.startsWith("/api/lemonsqueezy/webhook") &&
     ["POST", "PUT", "PATCH", "DELETE"].includes(method)
   ) {
     const origin = request.headers.get("origin");

@@ -1,5 +1,29 @@
 # TODO List — Active & Future Features
 
+## 🚀 Production Go-Live Checklist
+- [ ] **1. Deploy Convex to Production**
+  - Run `npx convex deploy` in the terminal to deploy functions and schema to `rapid-peccary-57`.
+  - Run `npx convex run seed:seedAdminUser --prod` to create production admin user.
+- [ ] **2. Configure Vercel Environment Variables**
+  - Add `CONVEX_DEPLOYMENT=rapid-peccary-57`
+  - Add `NEXT_PUBLIC_CONVEX_URL=https://rapid-peccary-57.convex.cloud`
+  - Add `NEXT_PUBLIC_CONVEX_SITE_URL=https://rapid-peccary-57.convex.site`
+  - Add `NEXT_PUBLIC_APP_URL=https://shortlist-web-six.vercel.app` (or custom domain)
+  - Add `LEMONSQUEEZY_API_KEY`, `LEMONSQUEEZY_STORE_ID=455602`, `LEMONSQUEEZY_VARIANT_ID=2035962`, `LEMONSQUEEZY_WEBHOOK_SECRET=shortlist_ls_secret_2026`
+  - Add `OPENROUTER_API_KEY`, `GEMINI_API_KEY`, `GROQ_API_KEY`
+  - Add `RESEND_API_KEY`
+  - Add `NEXT_PUBLIC_GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` (if using Google OAuth)
+- [ ] **3. Setup Lemon Squeezy Webhook**
+  - URL: `https://shortlist-web-six.vercel.app/api/lemonsqueezy/webhook`
+  - Secret: `shortlist_ls_secret_2026`
+  - Events: `order_created`, `subscription_created`, `subscription_updated`, `subscription_cancelled`
+- [ ] **4. Lemon Squeezy Store Live Toggle**
+  - Once Lemon Squeezy finishes review, switch **Test Mode ➔ OFF** in dashboard to accept live payments.
+- [ ] **5. Push & Trigger Production Deployment**
+  - Run `git push origin main` to deploy latest build to Vercel.
+
+---
+
 ## Resume Editor (Future Feature)
 - [ ] **PDF/Word-style Editor** — Edit resume content in a rich text editor (like Google Docs) before exporting to PDF
   - WYSIWYG editing with formatting toolbar (bold, italic, bullet lists)
